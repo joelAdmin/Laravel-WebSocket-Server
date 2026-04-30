@@ -32,6 +32,17 @@ return [
             'enable_client_messages' => false,
             'enable_statistics' => true,
         ],
+		
+		[
+            'id' => env('PUSHER_APP_ID2'),
+            'name' => 'pago', //env('APP_NAME'),
+            'key' => env('PUSHER_APP_KEY2'),
+            'secret' => env('PUSHER_APP_SECRET2'),
+            'path' => env('PUSHER_APP_PATH2'),
+            'capacity' => null,
+            'enable_client_messages' => false,
+            'enable_statistics' => true,
+        ],
     ],
 
     /*
@@ -129,6 +140,7 @@ return [
          */
         //'passphrase' => env('LARAVEL_WEBSOCKETS_SSL_PASSPHRASE', null),
         'passphrase' => null,
+		'verify_peer' => false,
     ],
 
     /*
